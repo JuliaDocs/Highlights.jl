@@ -1,6 +1,6 @@
 [Gogh]
-git-tree-sha1 = "e6716bca0b53ec737b1a4c42b81033665903682e"
+git-tree-sha1 = "358e4a6c39bf9d35388277f4bc1e4d8c53c40abc"
 
 [[Gogh.download]]
-url = "https://raw.githubusercontent.com/JuliaDocs/Highlights.jl/f9aaf5e936f640a6f5f732554accfb11a94c9093/gogh-v1257.tar.gz"
-sha256 = "3a386fa2c31781589a2a605f54f548b78fe63b85add0aac0321ea502387219d4"
+url = "https://raw.githubusercontent.com/JuliaDocs/Highlights.jl/86c9313f7294e290d0b20545de54e68ef7b17d17/gogh-v1270.tar.gz"
+sha256 = "98c435691a6832e0fa987cbb28e65c603a2136a026f12f661703da293337fa73"
